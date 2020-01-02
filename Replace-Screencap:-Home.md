@@ -2,6 +2,8 @@
 
 For a basic introduction, see [the GitHub Pages site](https://ewa.github.io/replace-screencap/).
 
+This should probably be renamed to "Replace-Screenshot" as that term has become [significantly more common](https://books.google.com/ngrams/graph?content=screenshot%2Cscreen+capture&case_insensitive=on&year_start=1980&year_end=2008&corpus=15&smoothing=3&share=&direct_url=t4%3B%2Cscreenshot%3B%2Cc0%3B%2Cs0%3B%3Bscreenshot%3B%2Cc0%3B%3BScreenshot%3B%2Cc0%3B.t4%3B%2Cscreen%20capture%3B%2Cc0%3B%2Cs0%3B%3Bscreen%20capture%3B%2Cc0%3B%3BScreen%20Capture%3B%2Cc0%3B%3BScreen%20capture%3B%2Cc0%3B%3BSCREEN%20CAPTURE%3B%2Cc0#t4%3B%2Cscreenshot%3B%2Cc0%3B%2Cs0%3B%3Bscreenshot%3B%2Cc0%3B%3BScreenshot%3B%2Cc0%3B.t4%3B%2Cscreen%20capture%3B%2Cc0%3B%2Cs0%3B%3Bscreen%20capture%3B%2Cc0%3B%3BScreen%20Capture%3B%2Cc0%3B%3BScreen%20capture%3B%2Cc0%3B%3BSCREEN%20CAPTURE%3B%2Cc0) than screencap or screen capture: 
+
 # Information & Observations (please contribute!)
 
 ## Advantages of screencap sharing
@@ -21,3 +23,12 @@ We can't hope to replace it without matching (or at least understanding) what's 
    1. Image upload / insertion / attachment is already a widely-implemented feature.
    2. Users are already familiar with how to add images in their preferred tools / platforms.
    3. This process ^^^^^ is fairly consistent across apps.
+5. Formatting is preserved:  The image consistently captures what the user saw at the moment they took it.  There's no guarantee that it will be displayed correctly later, especially if it's scaled, but it should be reasonable.
+
+## Limitations of screencap-based sharing
+
+Here are some of the issues I see:
+1.  By converting to an image, all information beyond "this pixel has this color (and brightness)" is lost.  This is probably more of a root cause than a specific issue.
+2.  Text is "lost" - The image can still be read by a human, and conceivably an OCR tool, but the machine-readable semantics are gone.  That means no screen-reader support unless a person retypes the content as an associated caption. It also means no text-searching and no copy-and-paste of text within the image (and probably a bunch of other things I can't think of at the moment.)
+3.  Functionality is lost.  Largely, this seems unavoidable and possibly even desirable: I don't want sharing a snapshot of an application's display to reproduce the application itself.  But I think there is at least one thing we do want:
+   1. Working hyperlinks in text:  A screenshot of a post that originally included hyperlinks is incredibly frustrating:  It _looks_ like you should be able to follow the links, and you want to follow one of the links, but that information is just gone.
